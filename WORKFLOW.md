@@ -33,3 +33,12 @@ branch dedicada a documentação
 **(1) toda mudança via pull request, sem push direto na main;** 
 **(2) mínimo 1 aprovação de gerente/diretoria;**
 **(3) passar por revisão do coordenador**
+
+#Lista de tipos
+**UpDadosNot: usado quando é necessario atualizar os dados do projeto**
+Diferente de feat porque não é uma funcionalidade nova, apenas um update
+
+**UpDadosPrice: Usado para atualizar os valores dos notebooks**
+Diferente do feat porque não é uma funcionalidade nova, apenas um update
+
+**UpSpec: Usado para atualizar ficha técnica que estava errada ou incompleta.**
