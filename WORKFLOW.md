@@ -1,0 +1,2 @@
+#MODELO ADOTADO
+**O GitHub Flow seria o Workflow ideal para o projeto, pois não é um projeto muito extenso, pois possui somente duas seções. Contendo ajustes pequenos e constantes no site. Possui uma branch por tarefa e mudanças entrando aos poucos**
