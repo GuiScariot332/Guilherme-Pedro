@@ -21,3 +21,10 @@ Corrigir erros critios em ambiente de produção
 
 **docs(docs/)**
 branch dedicada a documentação  
+
+#Regras de atualização
+**Feature: Atualizar toda vez que tiver uma funcionalidade nova**
+**hotflix: atualizar assim que o erro critico no ssitema for corrigido**
+**bugfix: atualizar quando um bug for corrigido**
+**realese: atualizar somente quando todos os testes das funcionalidades forem concluidos e aprovados**
+**docs: atualizar quando sugir uma documentação nova**
