@@ -28,3 +28,8 @@ branch dedicada a documentação
 **bugfix: atualizar quando um bug for corrigido**
 **realese: atualizar somente quando todos os testes das funcionalidades forem concluidos e aprovados**
 **docs: atualizar quando sugir uma documentação nova**
+
+#Politicas de revisão
+**(1) toda mudança via pull request, sem push direto na main;** 
+**(2) mínimo 1 aprovação de gerente/diretoria;**
+**(3) passar por revisão do coordenador**
