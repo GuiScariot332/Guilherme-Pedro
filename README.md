@@ -7,3 +7,6 @@ Uma lista com o nome, configurações e preço dos notebooks e uma seção para 
 
 Confira nosso arquivo de workflow para ver como o sistema funciona
 [Veja nosso workflow](WORKFLOW.md)
+
+#Como revisar mudanças
+Trabalhamos com git checkout e com as branches
